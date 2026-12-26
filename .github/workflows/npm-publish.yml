@@ -15,15 +15,11 @@ jobs:
         with:
           node-version: 22
 
-      - uses: oven-sh/setup-bun@v2
-        with:
-          bun-version: latest
-
       - name: Install dependencies
-        run: bun install --frozen-lockfile
+        run: npm ci
 
       - name: Build demo site
-        run: bun run build
+        run: npm run build
 
   publish-npm:
     name: Publish package
@@ -40,12 +36,8 @@ jobs:
           node-version: 22
           registry-url: https://registry.npmjs.org/
 
-      - uses: oven-sh/setup-bun@v2
-        with:
-          bun-version: latest
-
       - name: Install dependencies
-        run: bun install --frozen-lockfile
+        run: npm ci
 
       - name: Publish
         run: npm publish --provenance --access public

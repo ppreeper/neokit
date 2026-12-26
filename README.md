@@ -5,8 +5,6 @@ An [Astro](https://astro.build) component library built on [DaisyUI](https://dai
 ## Installation
 
 ```sh
-bun add @ppreeper/neokit
-# or
 npm install @ppreeper/neokit
 ```
 
@@ -96,6 +94,10 @@ All 61 components map 1:1 to DaisyUI's component list.
 - `@tailwindcss/vite >= 4.0.0`
 
 Both are `devDependencies` in your Astro project and do not need to be added separately if you already have Astro installed.
+
+## Security updates
+
+This repository runs its own security update workflow in `.github/workflows/security-audit.yml` on a weekly schedule and when dependency files change. It runs `npm audit`, applies non-breaking fixes with `npm audit fix`, verifies the build, opens or updates an automated pull request, and tracks unresolved vulnerabilities in a `security` issue. It does not depend solely on Dependabot.
 
 ## License
 

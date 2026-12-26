@@ -5,9 +5,9 @@ tasks:
   astro-dev:
     desc: Start Astro development server
     cmds:
-      - "bun run dev"
+      - "npm run dev"
 
   dev:
     desc: Start development server with hot reload
     cmds:
-      - "bun run dev"
+      - "npm run dev"
